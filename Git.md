@@ -1,6 +1,11 @@
 
 ## Git 常用总结
 
+- git bisect
+- git blame
+- git reflog
+- git format-patch
+
 ### branch
 
 - 查看远程分支 `git branch -a`
